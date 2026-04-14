@@ -1,0 +1,33 @@
+# Script de despliegue manual para subir tu proyecto PHP MVC a hosting compartido (InfinityFree, cPanel, etc.)
+
+1. **En tu proyecto local, elimina o renombra el archivo `index.php` que está en la raíz (NO el de la carpeta public).**
+   - Ejemplo: renómbralo a `index-local.php` o bórralo.
+
+2. **Copia el contenido de la carpeta `public` a la raíz de `htdocs` (o `public_html`) de tu hosting.**
+   - Incluye: `index.php`, `.htaccess`, `css/`, `js/`, `img/`, etc.
+
+3. **Copia las carpetas `app`, `config`, y cualquier otra necesaria a la raíz de `htdocs`.**
+   - Así tu estructura en el hosting será:
+     ```
+     htdocs/
+     ├── index.php
+     ├── .htaccess
+     ├── css/
+     ├── js/
+     ├── img/
+     ├── app/
+     ├── config/
+     └── ...
+     ```
+
+4. **Verifica que el archivo `.htaccess` esté en la raíz de htdocs y tenga las reglas correctas.**
+
+5. **Asegúrate de que la configuración de la base de datos en `config/database.php` esté lista para producción.**
+
+6. **No subas archivos innecesarios como backups, archivos locales, o el index.php de la raíz local.**
+
+7. **Cuando el DNS apunte correctamente, tu web funcionará en el dominio.**
+
+---
+
+¿Listo para subir? Si tienes dudas, dime qué archivos tienes en la raíz y te ayudo a limpiar antes de subir.
